@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - IntelliGuru</title>
+  <link rel="stylesheet" href="contact.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  {% comment %} <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">intelliguru</div>
+      <nav class="nav">
+        <a href="#">Home</a>
+        <a href="#">Trending</a>
+        <a href="#">About</a>
+        <a href="#">Service</a>
+        <a href="#" class="active">Contact Us</a>
+      </nav>
+      <div class="auth">
+        <a href="#" class="login">Login</a>
+        <a href="#" class="signup">Signup</a>
+        <button class="btn-started">Get Started</button>
+      </div>
+    </div>
+  </header> {% endcomment %}
+
+  <!-- Main Content -->
+  <main class="container">
+    <section class="contact-section">
+      <h1>Contact Us</h1>
+      <p>Fill following information to get the desired career path.</p>
+
+      <div class="contact-wrapper">
+        <div class="info-card">
+          <h2>Contact Us</h2>
+          <p>You can contact us with any question or issues you have using provided contact details. Feel free to reach out to us for assistance.</p>
+          <ul class="contact-info">
+            <li><i class="fas fa-map-marker-alt"></i> Lekhnath-27, Pokhara, Nepal</li>
+            <li><i class="fas fa-phone"></i> +977-9761281128</li>
+            <li><i class="fas fa-envelope"></i> intelliguri@gmail.com</li>
+          </ul>
+        </div>
+
+        <div class="form-card">
+          <h2>Get in touch with us</h2>
+          <form id="contact-form">
+            <input type="text" placeholder="Enter your full Name" required />
+            <input type="email" placeholder="Enter your Email Address." required />
+            <input type="tel" placeholder="Enter your Phone number." required />
+            <textarea placeholder="Enter your Message here." rows="5" required></textarea>
+            <button type="submit" class="btn-submit">Send message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="logo">
+          <img src="https://via.placeholder.com/100x30?text=IntelliGuru" alt="IntelliGuru Logo" />
+        </div>
+        <div class="quick-links">
+          <h4>Quick Link</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Category</a></li>
+            <li><a href="#">About Us</a></li>
+          </ul>
+        </div>
+        <div class="support">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+          </ul>
+        </div>
+        <div class="contact-info">
+          <h4>Contact Us</h4>
+          <p><i class="fas fa-phone"></i> +977802855356</p>
+          <p><i class="fas fa-envelope"></i> intelliguri@gmail.com</p>
+        </div>
+      </div>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <div class="copyright">
+        <p>Copyright © 2024 - IntelliGuru</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <script>
+    // Form submission
+    document.getElementById("contact-form").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("Message sent successfully!");
+    });
+  </script>
+</body>
+</html>

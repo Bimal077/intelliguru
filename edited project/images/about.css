@@ -1,0 +1,359 @@
+/* Reset & Base  home page and login and sign up ko aautai mah xa hai */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Header */
+.header {
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0066cc;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #333;
+  margin-left: 20px;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: #0066cc;
+}
+
+.auth {
+  display: flex;
+  gap: 15px;
+}
+
+.login, .signup {
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.login {
+  color: #0066cc;
+  border: 1px solid #0066cc;
+}
+
+.signup {
+  background-color: #0066cc;
+  color: white;
+}
+
+/* About Section */
+.about {
+  padding: 60px 0;
+  background-color: white;
+}
+
+.about h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #0066cc;
+}
+
+.about p {
+  margin-bottom: 30px;
+  color: #555;
+  font-size: 1rem;
+}
+
+.features {
+  list-style: none;
+  margin: 20px 0;
+}
+
+.features li {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #555;
+}
+
+.features i {
+  color: #0066cc;
+}
+
+/* Testimonials */
+.testimonials {
+  padding: 60px 0;
+  background-color: #f5f7fa;
+}
+
+.testimonials h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #0066cc;
+}
+
+.testimonials p {
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.testimonial-card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.rating span:first-child {
+  color: #ffcc00;
+  font-size: 1.2rem;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.author img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.author h4 {
+  font-size: 1rem;
+  margin: 0;
+  color: #333;
+}
+
+.author p {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 0;
+}
+
+/* FAQ */
+.faq {
+  padding: 60px 0;
+  background-color: white;
+}
+
+.faq h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #0066cc;
+}
+
+.faq p {
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.faq-container {
+  margin-bottom: 30px;
+}
+
+.faq-item {
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 15px;
+  background-color: #f5f7fa;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+
+.faq-question:hover {
+  background-color: #e8f4f8;
+}
+
+.faq-answer {
+  padding: 15px;
+  background-color: white;
+  display: none;
+}
+
+.faq-item.active .faq-answer {
+  display: block;
+}
+
+.btn-contact {
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-contact:hover {
+  background-color: #0055aa;
+}
+
+/* Footer */
+.footer {
+  background-color: #0c121f;
+  color: #ddd;
+  padding: 50px 0 20px;
+  border-top: 4px solid #0066cc;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0066cc;
+  margin-bottom: 20px;
+}
+
+.quick-links, .support, .contact {
+  flex: 1;
+  min-width: 200px;
+}
+
+.quick-links h4, .support h4, .contact h4 {
+  margin-bottom: 15px;
+  color: white;
+}
+
+.quick-links ul, .support ul, .contact ul {
+  list-style: none;
+}
+
+.quick-links li, .support li, .contact li {
+  margin-bottom: 10px;
+}
+
+.quick-links a, .support a, .contact a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.quick-links a:hover, .support a:hover, .contact a:hover {
+  color: #0066cc;
+}
+
+.contact p {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact i {
+  color: #0066cc;
+}
+
+.copyright {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #1a2d40;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header .container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .auth {
+    margin-top: 10px;
+  }
+
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-item {
+    margin-bottom: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .faq h2 {
+    font-size: 1.5rem;
+  }
+
+  .footer-content {
+    flex-direction: column;
+  }
+
+  .quick-links, .support, .contact {
+    flex: none;
+    width: 100%;
+  }
+}

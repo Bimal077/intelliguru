@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expert Post - IntelliGuru</title>
+  <link rel="stylesheet" href="expert.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a href="#">Home</a> > <span>Expert</span>
+  </div>
+
+  <!-- Main Content -->
+  <main class="container">
+    <div class="expert-page">
+      <!-- Profile Card -->
+      <div class="profile-card">
+        <div class="avatar">
+          <img src="https://www.freepassphoto.com/" alt="Manoj Shrees Magar" />
+        </div>
+        <h2>Manoj Shrees Magar</h2>
+        <p>Aspiring UI/UX Developer | Student at Tech University</p>
+        <div class="badge">
+          <i class="fas fa-certificate"></i>
+        </div>
+        <button class="btn-create">Create post</button>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- Posts Section -->
+      <div class="posts-section">
+        <h2>Expert post</h2>
+        <div class="no-posts">
+          <i class="fas fa-file-alt"></i>
+          <h3>No posts Yet</h3>
+          <p>Share your knowledge with the community by creating your first post.</p>
+          <button class="btn-create-post">Create your first post</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <script>
+    // Add click event to buttons
+    document.querySelectorAll('.btn-create, .btn-create-post').forEach(btn => {
+      btn.addEventListener('click', () => {
+        alert("Post creation initiated!");
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #e8f4f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    padding: 15px 0;
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 30px;
+}
+
+.breadcrumb a {
+    color: #088395;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.breadcrumb span {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Expert Page */
+.expert-page {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.profile-card {
+    flex: 1;
+    min-width: 300px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.avatar img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    border: 4px solid #088395;
+    object-fit: cover;
+}
+
+.profile-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.profile-card p {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.badge {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    color: #ffcc00;
+}
+
+.badge i {
+    font-size: 1.8rem;
+}
+
+.btn-create {
+    width: 100%;
+    padding: 12px;
+    background-color: #088395;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 15px;
+}
+
+.btn-create:hover {
+    background-color: #088395;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-icons a {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f5f7fa;
+    border-radius: 50%;
+    color: #333;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background-color: #088395;
+    color: white;
+}
+
+/* Posts Section */
+.posts-section {
+    flex: 2;
+    min-width: 300px;
+}
+
+.posts-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.no-posts {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.no-posts i {
+    font-size: 3rem;
+    color: #ccc;
+    margin-bottom: 15px;
+}
+
+.no-posts h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.no-posts p {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+.btn-create-post {
+    background-color: #088395;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-create-post:hover {
+    background-color: #088395;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .expert-page {
+        flex-direction: column;
+    }
+
+    .profile-card,
+    .posts-section {
+        min-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .avatar img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .profile-card h2 {
+        font-size: 1.3rem;
+    }
+
+    .btn-create {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+
+    .btn-create-post {
+        padding: 8px 16px;
+        font-size: 0.9rem;
+    }
+}
